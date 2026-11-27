@@ -1,0 +1,278 @@
+
+/* ページ全体の基本設定 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 20px;
+  background-color: #F4F3EC;
+  color: #3D4839;
+  font-family: "Arial", sans-serif;
+}
+
+/* クイズ全体のカード */
+.quiz-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 40px;
+  background-color: #FFFFFF;
+  border-radius: 18px;
+  box-shadow: 0 5px 25px rgba(60, 70, 50, 0.07);
+  text-align: center;
+}
+
+/* タイトル */
+h1 {
+  color: #71816A;
+  font-size: 30px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: 23px;
+  line-height: 1.6;
+  margin: 25px 0;
+}
+
+p {
+  line-height: 1.8;
+  color: #777F70;
+}
+
+/* ボタンの共通設定 */
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 14px 25px;
+  background-color: #87977C;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* ボタンにマウスを乗せたとき */
+button:hover {
+  background-color: #66775F;
+  transform: translateY(-2px);
+}
+
+/* 回答ボタンを並べる場所 */
+#answer-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+/* 回答ボタン */
+#answer-buttons button {
+  background-color: #F1F2EB;
+  color: #3D4839;
+  border: 1px solid #DDE2D5;
+}
+
+#answer-buttons button:hover {
+  background-color: #E3E9DC;
+}
+
+/* 正解・不正解の表示 */
+#feedback {
+  font-weight: bold;
+  margin: 25px 0;
+  font-size: 18px;
+}
+
+/* 画面が小さいときの設定 */
+@media (max-width: 600px) {
+  .quiz-container {
+    padding: 25px 18px;
+    margin: 15px auto;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 19px;
+  }
+
+  #answer-buttons {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* 進行状況バーの背景 */
+.progress-track {
+  width: 100%;
+  height: 8px;
+  background-color: #E3E5DA;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 15px 0 25px;
+}
+
+/* 進行状況バーの色 */
+.progress-fill {
+  width: 0%;
+  height: 100%;
+  background-color: #87977C;
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+
+/* 動物の写真 */
+#animal-image {
+  width: 100%;
+  max-width: 850px;
+  height: 320px;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 22px;
+  display: block;
+  margin: 15px auto;
+}
+
+
+/* 問題文 */
+#question {
+  font-size: 20px;
+  line-height: 1.5;
+  margin: 20px 0;
+}
+
+/* 選択肢 */
+#answer-buttons button {
+  font-size: 15px;
+  padding: 14px;
+}
+
+
+/* ページ全体の余白を調整 */
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* 画面全体の横幅を管理 */
+* {
+  box-sizing: border-box;
+}
+
+/* メイン画面 */
+main {
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+
+/* スマホ用の表示調整 */
+@media (max-width: 600px) {
+  main {
+    width: 100%;
+    padding: 15px;
+    margin: 10px auto;
+  }
+
+  #animal-image {
+    width: 100%;
+    height: 230px;
+  }
+
+  #question {
+    font-size: 20px;
+  }
+
+  #answer-buttons button {
+    font-size: 16px;
+    padding: 13px;
+  }
+}
+
+
+/* =========================
+   結果画面
+========================= */
+
+#result-screen {
+  text-align: center;
+  padding: 25px;
+}
+
+/* 小さなタイトル */
+.result-label {
+  color: #89977F;
+  font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* 結果画面の見出し */
+#result-screen h2 {
+  color: #455442;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+/* 得点カード */
+.result-card {
+  background-color: #F4F1E8;
+  border-radius: 20px;
+  padding: 25px;
+  max-width: 500px;
+  margin: 25px auto;
+}
+
+/* カードの小見出し */
+.result-subtitle {
+  color: #89977F;
+  font-size: 14px;
+}
+
+/* 得点 */
+#score {
+  color: #455442;
+  font-size: 42px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+/* 正解率 */
+#accuracy {
+  color: #89977F;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* 結果コメント */
+#result-comment {
+  color: #596653;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+/* 再挑戦ボタン */
+#retry-button {
+  background-color: #89977F;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 15px 35px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#retry-button:hover {
+  background-color: #6F8067;
+  transform: translateY(-2px);
+}
